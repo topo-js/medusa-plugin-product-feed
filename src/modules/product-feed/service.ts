@@ -9,11 +9,12 @@ const DEFAULT_REFRESH_INTERVAL = 60;
 class ProductFeedModuleService extends MedusaService({ ProductFeed }) {
   protected readonly options_: ProductFeedModuleOptions;
 
+  // Medusa passes (container, options); both go on to MedusaService.
   constructor(
-    container: Record<string, unknown>,
-    options: ProductFeedModuleOptions = {},
+    ...args: [Record<string, unknown>, ProductFeedModuleOptions?, ...unknown[]]
   ) {
-    super(...arguments);
+    super(...args);
+    const [, options = {}] = args;
     this.options_ = options;
   }
 
