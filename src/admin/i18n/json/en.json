@@ -1,0 +1,30 @@
+{
+  "topojsProductFeed": {
+    "title": "Product feeds",
+    "description": "Feeds for Google Merchant Center and Meta Catalog. Set them up in medusa-config.ts; they regenerate on a schedule.",
+    "empty": "No feeds yet. Add them to the plugin's feeds option in medusa-config.ts.",
+    "fields": {
+      "feed": "Feed",
+      "channel": "Channel",
+      "items": "Items",
+      "generatedAt": "Generated",
+      "status": "Status",
+      "url": "URL"
+    },
+    "channels": {
+      "google": "Google Merchant",
+      "meta": "Meta Catalog"
+    },
+    "status": {
+      "ok": "Ready",
+      "failed": "Failed",
+      "pending": "Not generated"
+    },
+    "never": "Never",
+    "generate": "Generate now",
+    "toast": {
+      "generated": "Feed {{handle}} generated with {{count}} items",
+      "failed": "Feed {{handle}} failed: {{message}}"
+    }
+  }
+}
